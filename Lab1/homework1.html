@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик покупок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Основний контейнер (ділиться на 2 колонки) -->
+    <main class="container">
+
+        <!-- Ліва колонка: Управління покупками -->
+        <section class="shopping-list-section">
+            <h1 class="visually-hidden">Управління списком покупок</h1>
+
+            <!-- Форма додавання -->
+            <form class="add-item-form" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="Назва товару" aria-label="Назва товару" required>
+                <button type="submit" class="btn btn-add" data-tooltip="Додати товар до списку">Додати</button>
+            </form>
+
+            <!-- Список товарів -->
+            <ul class="items-list">
+                <!-- Помідори (Куплено) -->
+                <li class="item-row">
+                    <span class="item-name strike-through">Помідори</span>
+                    <div class="item-actions">
+                        <span class="quantity-badge text-muted">2</span>
+                        <button class="btn btn-status row-bought" data-tooltip="Позначити як не куплено">Не
+                            куплено</button>
+                    </div>
+                </li>
+
+                <!-- Печиво -->
+                <li class="item-row">
+                    <span class="item-name">Печиво</span>
+                    <div class="item-actions">
+                        <button class="btn btn-circle btn-minus" data-tooltip="Зменшити кількість"
+                            aria-label="Зменшити кількість">−</button>
+                        <span class="quantity-badge">2</span>
+                        <button class="btn btn-circle btn-plus" data-tooltip="Збільшити кількість"
+                            aria-label="Збільшити кількість">+</button>
+                        <button class="btn btn-status" data-tooltip="Позначити як куплено">Куплено</button>
+                        <button class="btn btn-circle btn-danger" data-tooltip="Видалити товар"
+                            aria-label="Видалити товар">×</button>
+                    </div>
+                </li>
+
+                <!-- Сир (Редагування) -->
+                <li class="item-row">
+                    <input type="text" class="edit-input" value="Сир" aria-label="Редагувати назву товару">
+                    <div class="item-actions">
+                        <button class="btn btn-circle btn-minus" data-tooltip="Зменшити кількість"
+                            aria-label="Зменшити кількість">−</button>
+                        <span class="quantity-badge">1</span>
+                        <button class="btn btn-circle btn-plus" data-tooltip="Збільшити кількість"
+                            aria-label="Збільшити кількість">+</button>
+                        <button class="btn btn-status" data-tooltip="Позначити як куплено">Куплено</button>
+                        <button class="btn btn-circle btn-danger" data-tooltip="Видалити товар"
+                            aria-label="Видалити товар">×</button>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Права колонка: Статистика -->
+        <aside class="summary-section">
+            <div class="summary-box">
+                <h2>Залишилося</h2>
+                <div class="tags-container">
+                    <span class="tag">Печиво <span class="tag-count">2</span></span>
+                    <span class="tag">Сир <span class="tag-count">1</span></span>
+                </div>
+            </div>
+
+            <div class="summary-box">
+                <h2>Куплено</h2>
+                <div class="tags-container">
+                    <span class="tag tag-bought">Помідори <span class="tag-count">2</span></span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Блок бейджа (Пункти 1, 2, 3) -->
+    <div class="author-badge" role="complementary">
+        <!-- Текст для звичайного екрану -->
+        <div class="badge-title">Buy List</div>
+        <div class="badge-author-hover">Created by:<br><strong>Polina Kostiuk</strong></div>
+
+        <!-- Текст виключно для друку -->
+        <div class="badge-author-print">Created by:<br><strong>Polina Kostiuk</strong></div>
+    </div>
+
+</body>
+
+</html>
