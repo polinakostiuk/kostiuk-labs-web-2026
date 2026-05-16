@@ -1,1 +1,4 @@
-# kostiuk-labs-web-2026
+# Поліна Костюк
+
+<p.kostiuk@ukma.edu.ua>
+КН, Група 1
