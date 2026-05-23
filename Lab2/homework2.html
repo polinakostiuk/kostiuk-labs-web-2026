@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик покупок — Інтерактивний список</title>
+    <link rel="stylesheet" href="homework2.css">
+    <!-- Підключаємо скрипт як defer для гарантії завантаження DOM -->
+    <script src="homework2.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Основний контейнер (ділиться на 2 колонки) -->
+    <main class="container">
+
+        <!-- Ліва колонка: Управління покупками -->
+        <section class="shopping-list-section">
+            <h1 class="visually-hidden">Управління списком покупок</h1>
+
+            <!-- Форма додавання -->
+            <form class="add-item-form" id="add-form">
+                <input type="text" id="item-input" placeholder="Назва товару" aria-label="Назва товару" required autocomplete="off">
+                <button type="submit" class="btn btn-add" data-tooltip="Додати товар до списку">Додати</button>
+            </form>
+
+            <!-- Список товарів (генерується динамічно) -->
+            <ul class="items-list" id="items-list">
+                <!-- Товари додаватимуться динамічно за допомогою JS -->
+            </ul>
+        </section>
+
+        <!-- Права колонка: Статистика -->
+        <aside class="summary-section">
+            <div class="summary-box">
+                <h2>Залишилося</h2>
+                <div class="tags-container" id="remaining-container">
+                    <!-- Залишилося купити (генерується динамічно) -->
+                </div>
+            </div>
+
+            <div class="summary-box">
+                <h2>Куплено</h2>
+                <div class="tags-container" id="bought-container">
+                    <!-- Уже куплено (генерується динамічно) -->
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Блок бейджа (Пункти 1, 2, 3) -->
+    <div class="author-badge" role="complementary">
+        <!-- Текст для звичайного екрану -->
+        <div class="badge-title">Buy List</div>
+        <div class="badge-author-hover">Created by:<br><strong>Polina Kostiuk</strong></div>
+
+        <!-- Текст виключно для друку -->
+        <div class="badge-author-print">Created by:<br><strong>Polina Kostiuk</strong></div>
+    </div>
+
+</body>
+
+</html>
