@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик покупок — Інтерактивний список</title>
+    <link rel="stylesheet" href="homework2.css">
+    <script src="homework2.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        <section class="shopping-list-section">
+            <h1 class="visually-hidden">Управління списком покупок</h1>
+            <form class="add-item-form" id="add-form">
+                <input type="text" id="item-input" placeholder="Назва товару" aria-label="Назва товару" required
+                    autocomplete="off">
+                <button type="submit" class="btn btn-add" data-tooltip="Додати товар до списку">Додати</button>
+            </form>
+            <ul class="items-list" id="items-list">
+            </ul>
+        </section>
+        <aside class="summary-section">
+            <div class="summary-box">
+                <h2>Залишилося</h2>
+                <div class="tags-container" id="remaining-container">
+                </div>
+            </div>
+            <div class="summary-box">
+                <h2>Куплено</h2>
+                <div class="tags-container" id="bought-container">
+                </div>
+            </div>
+        </aside>
+    </main>
+    <div class="author-badge" role="complementary">
+        <div class="badge-title">Buy List</div>
+        <div class="badge-author-hover">Created by:<br><strong>Polina Kostiuk</strong></div>
+        <div class="badge-author-print">Created by:<br><strong>Polina Kostiuk</strong></div>
+    </div>
+</body>
+
+</html>
